@@ -1,0 +1,1 @@
+/home/dimitrios/2024/syspro/ask2/hw2-sirjimmaras/source@127.0.0.1:8000 /home/dimitrios/2024/syspro/ask2/hw2-sirjimmaras/target@127.0.0.1:8080
